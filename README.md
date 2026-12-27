@@ -1,3 +1,50 @@
+# SauceDemo Login Automation
+
+## Objective
+Automate three login scenarios on SauceDemo.
+
+## Tools
+- Java 17+
+- Maven
+- Selenium WebDriver
+- TestNG
+- Google Chrome
+
+## Test cases
+1. Standard user logs in successfully.
+2. Locked-out user is rejected with an error.
+3. Wrong password is rejected with an error.
+
+## Run
+From the project root:
+mvn clean test
+
+## Reports
+See target/surefire-reports/.
+
+## Notes
+Uses public practice credentials displayed on SauceDemo.
+No live Shramii system is accessed.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <<<<<<< HEAD
 # Sauce Demo login tests (Playwright)
 
